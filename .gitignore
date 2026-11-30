@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+venv/
+
+# Environment variables
+.env
+
+# User data and credentials
+data/user_info.json
+data/users.json
+users.json
+*.db
+*.sqlite3
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

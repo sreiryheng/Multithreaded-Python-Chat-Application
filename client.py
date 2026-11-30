@@ -1,6 +1,7 @@
 import socket
 import threading
 import json
+from getpass import getpass
 
 
 def receive_messages(sock):
@@ -106,7 +107,7 @@ def run_client(server_name, server_port):
         return
 
     username = input("Enter username: ").strip()
-    password = input("Enter password: ").strip()
+    password = getpass("Enter password: ")
 
     login_message = {
         "command": "login",
